@@ -1,2 +1,11 @@
-Home
-Gameplay
+* [Home](https://github.com/andrewd440/BattleStage/wiki)
+* [Gameplay](https://github.com/andrewd440/BattleStage/wiki/Gameplay)
+ * Mechanics
+ * Controls
+ * Modes
+* UI
+* Assets
+ * Characters
+ * Weapons
+ * Equipment
+ * Environment
