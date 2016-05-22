@@ -1,0 +1,2 @@
+HMD integration will allow players to play the game in their devices on a stereoscopic 3D screen using normal controls, gamepad or keyboard and mouse.
+Players will be able to spectate using full head tracking. Spectators can follow other players or freeroam the map.
