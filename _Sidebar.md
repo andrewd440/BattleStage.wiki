@@ -11,3 +11,6 @@
   * Weapons
   * Equipment
   * Environment
+* Platforms
+ * PC
+ * VR Integration
