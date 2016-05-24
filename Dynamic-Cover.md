@@ -1,4 +1,4 @@
-Map based over manipulation  
+Map based cover manipulation  
 * Activating a sheild
 * Extending/Closing off walls
 
