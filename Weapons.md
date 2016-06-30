@@ -5,3 +5,4 @@
  * Explosive - Grenades, C4
  * Gadget? - Cover generator, Speed booster, Jump pack
 * Tight weapon handling (firing from hip semi-accurately)
+* Loadout weight will not affect movement
