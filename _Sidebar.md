@@ -6,7 +6,7 @@
   * Controls
   * Modes
 * UI
- * [Architecture](https://github.com/andrewd440/BattleStage/wiki/UI-Architeture)
+ * [Architecture](https://github.com/andrewd440/BattleStage/wiki/UI-Architecture)
 * Assets
   * Characters
   * Weapons
